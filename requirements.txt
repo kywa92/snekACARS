@@ -1,0 +1,7 @@
+PyQt6>=6.6.0
+SimConnect>=0.4.26
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+persist-queue>=0.8.0
+python-dateutil>=2.8.2
